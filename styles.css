@@ -1,0 +1,32 @@
+body {
+    font-family: Arial;
+    margin: 0;
+    background: #eef2f3;
+}
+
+header, footer {
+    background: #1e88e5;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+}
+
+.buscador {
+    display: flex;
+    justify-content: center;
+    margin-top: 2rem;
+}
+
+.buscador input {
+    padding: 10px;
+    width: 250px;
+}
+
+.buscador button {
+    padding: 10px;
+    margin-left: 10px;
+    background: #1e88e5;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
